@@ -37,7 +37,7 @@ export function buildSeedState(now = new Date()): AppState {
       targetRole: 'Junior Full-Stack Developer',
       location: 'Phnom Penh, Cambodia',
       bio: 'Building full-stack web applications, sharpening English fluency, and designing a disciplined, balanced 2027.',
-      avatarUrl: '/src/assets/images/avatar_darinhil_1798103197624.jpg',
+      avatarUrl: `${import.meta.env.BASE_URL}src/assets/images/avatar_darinhil_1798103197624.jpg`,
     },
     settings: {
       theme: 'light',
