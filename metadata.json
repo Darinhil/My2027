@@ -1,0 +1,6 @@
+{
+  "name": "MY 2027",
+  "description": "Design Your Life. Build Your Future. A complete personal life management platform for goals, daily planning, tasks, career, programming, English, education, finance, health, habits, journal, and analytics.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

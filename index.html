@@ -1,0 +1,41 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>MY 2027 — Design Your Life. Build Your Future.</title>
+    <meta
+      name="description"
+      content="Design Your Life. Build Your Future. A complete personal life management platform for goals, daily planning, tasks, career, programming, English, education, finance, health, habits, journal, and analytics."
+    />
+    <meta property="og:title" content="MY 2027 — Design Your Life. Build Your Future." />
+    <meta
+      property="og:description"
+      content="Plan, organize, track, and improve every important part of your life throughout 2027."
+    />
+    <meta property="og:type" content="website" />
+    <meta name="twitter:card" content="summary_large_image" />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=DM+Sans:ital,opsz,wght@0,9..40,400;0,9..40,500;0,9..40,600;0,9..40,700;1,9..40,400&family=JetBrains+Mono:wght@400;500;600&family=Plus+Jakarta+Sans:wght@500;600;700;800&display=swap"
+      rel="stylesheet"
+    />
+    <script>
+      (function () {
+        try {
+          var saved = localStorage.getItem('my2027_theme');
+          if (saved === 'dark') {
+            document.documentElement.classList.add('dark');
+          } else if (!saved && window.matchMedia && window.matchMedia('(prefers-color-scheme: dark)').matches) {
+            document.documentElement.classList.remove('dark');
+          }
+        } catch (e) {}
+      })();
+    </script>
+  </head>
+  <body class="bg-[#f5f6f8] text-[#0f172a] dark:bg-[#0b0f17] dark:text-[#f1f5f9] antialiased selection:bg-violet-500/20 selection:text-violet-700 dark:selection:text-violet-200">
+    <div id="root"></div>
+    <script type="module" src="/src/main.tsx"></script>
+  </body>
+</html>
